@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reciclaje en el Hogar</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+    
+    <style>
+        /* --- ESTILOS GENERALES --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f4f9f4; /* Un verde muy pálido, casi blanco */
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* --- HERO SECTION (La parte de arriba impactante) --- */
+        .hero {
+            /* Efecto Parallax: La imagen se queda fija */
+            background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?q=80&w=1920&auto=format&fit=crop');
+            height: 80vh; /* Ocupa el 80% de la altura de la pantalla */
+            background-attachment: fixed;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+            animation: fadeIn 2s ease-in; /* Animación de entrada suave */
+        }
+
+        .hero p {
+            font-size: 1.5rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* --- SECCIÓN DE CONTENIDO --- */
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 50px 20px;
+        }
+
+        h2.section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            color: #2e7d32; /* Verde bosque */
+            margin-bottom: 40px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        /* --- TARJETAS (GRID) --- */
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: all 0.3s ease; /* Esto hace la magia del movimiento suave */
+            cursor: pointer;
+        }
+
+        /* Efecto dinámico al pasar el ratón */
+        .card:hover {
+            transform: translateY(-10px); /* Se mueve hacia arriba */
+            box-shadow: 0 15px 30px rgba(46, 125, 50, 0.3); /* Sombra verde */
+        }
+
+        .card-img {
+            height: 200px;
+            width: 100%;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 20px;
+            text-align: center;
+        }
+
+        .card-title {
+            color: #2e7d32;
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+        }
+
+        /* Colores específicos para los tipos de reciclaje */
+        .yellow { border-bottom: 5px solid #fbc02d; }
+        .blue { border-bottom: 5px solid #1976d2; }
+        .green { border-bottom: 5px solid #388e3c; }
+
+        /* --- BOTÓN DE LLAMADA A LA ACCIÓN --- */
+        .btn-container {
+            text-align: center;
+            margin-top: 60px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 15px 40px;
+            background-color: #2e7d32;
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 1.2rem;
+            transition: background 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #1b5e20;
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            background-color: #1b5e20;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+        }
+
+        /* Animación simple */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+        <div>
+            <h1>Recicla en Casa</h1>
+            <p>Pequeñas acciones que cambian el mundo. Aprende a separar correctamente.</p>
+        </div>
+    </section>
+
+
+        <h2 class="section-title">La Regla de los 3 Colores</h2>
+        <p style="text-align: center; margin-bottom: 40px; color: #666;">
+            El primer paso para un hogar sostenible es saber dónde va cada residuo.
+        </p>
+
+    
+            <img src="https://images.unsplash.com/photo-1595278069441-2cf29f8005a4?q=80&w=800&auto=format&fit=crop" alt="Envases de plástico" class="card-img">
+            
+            <h3 class="card-title">Contenedor Amarillo</h3>
+            <p>Aquí depositamos botellas de plástico, latas, briks y envases. Recuerda aplastarlos para ahorrar espacio.</p>
+        
+
+        
+            <img src="https://images.unsplash.com/photo-1605600659908-0ef719419d41?q=80&w=800&auto=format&fit=crop" alt="Papel y cartón" class="card-img">
+            
+            <h3 class="card-title">Contenedor Azul</h3>
+            <p>Exclusivo para papel y cartón. Cajas de zapatos, periódicos, revistas y folios. ¡Sin restos de comida!</p>
+        
+
+        
+            <img src="https://images.unsplash.com/photo-1532323544230-7191fd51bc1b?auto=format&fit=crop&w=800&q=80" alt="Gente reciclando" class="card-img">
+            <h3 class="card-title">Contenedor Verde</h3>
+            <p>Solo vidrio (botellas, tarros). Quita siempre los tapones y tapas antes de tirarlos. El cristal no va aquí.</p>
+
+    
+        <a href="#" class="btn">¡Empieza hoy mismo!</a>
+    
+
+    <footer>
+        <p>Proyecto Escolar de Reciclaje &copy; 2024 - Cuidemos el Planeta</p>
+    </footer>
+
+</body>
+</html>
